@@ -1,0 +1,382 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8ecc33f1-8845-4b01-9d81-d131d382433a")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 105.41 25.4)
+		(size 63.5 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "30cee548-85f6-4b2f-bc54-5037653cbe32")
+		(property "Sheetname" "[2] 02_BLOCK DIAGRAM"
+			(at 105.41 24.6884 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "[2] 02_BLOCK DIAGRAM.kicad_sch"
+			(at 105.41 65.3546 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_demo_project"
+				(path "/8ecc33f1-8845-4b01-9d81-d131d382433a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 34.036 132.842)
+		(size 64.262 34.036)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "39d8ac81-8d87-4522-83fb-6eb0079dcf89")
+		(property "Sheetname" "[7] AVR"
+			(at 34.036 132.1304 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "[7] AVR.kicad_sch"
+			(at 34.036 167.4626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_demo_project"
+				(path "/8ecc33f1-8845-4b01-9d81-d131d382433a"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 182.88 25.4)
+		(size 64.77 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4381811d-e129-48a9-a4d8-1d36b4a18088")
+		(property "Sheetname" "[3] 03_INDEX"
+			(at 182.88 24.6884 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "[03] 03_INDEX.kicad_sch"
+			(at 182.88 66.6246 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_demo_project"
+				(path "/8ecc33f1-8845-4b01-9d81-d131d382433a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 107.95 132.588)
+		(size 63.754 34.798)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5de26eda-5a94-4da4-bdd1-1f96ea2fc802")
+		(property "Sheetname" "[8] ISO_UARTc"
+			(at 107.95 131.8764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "[8] ISO_UARTc.kicad_sch"
+			(at 107.95 167.9706 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_demo_project"
+				(path "/8ecc33f1-8845-4b01-9d81-d131d382433a"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 106.68 78.74)
+		(size 63.5 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6266d9a2-f892-41ea-8ffe-a25d77bc57a1")
+		(property "Sheetname" "[5] MCU"
+			(at 106.68 78.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "[5] MCU.kicad_sch"
+			(at 106.68 118.6946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_demo_project"
+				(path "/8ecc33f1-8845-4b01-9d81-d131d382433a"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 184.15 78.486)
+		(size 64.262 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a5941ed0-2365-4d18-941c-171636b94b36")
+		(property "Sheetname" "[6] eMMC"
+			(at 184.15 77.7744 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "[6] eMMC.kicad_sch"
+			(at 184.15 118.4406 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_demo_project"
+				(path "/8ecc33f1-8845-4b01-9d81-d131d382433a"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 31.75 24.13)
+		(size 63.5 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ab0688b8-5440-4609-ac6c-0ab549e259d0")
+		(property "Sheetname" "[1] 01_COVER PAGE"
+			(at 31.75 23.4184 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "[1] 01_COVER PAGE.kicad_sch"
+			(at 31.75 65.3546 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_demo_project"
+				(path "/8ecc33f1-8845-4b01-9d81-d131d382433a"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 33.02 78.74)
+		(size 63.5 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f3fb6689-9442-4cc1-bba2-e8df63357436")
+		(property "Sheetname" "[4] POWER"
+			(at 33.02 78.0284 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "[4] POWER.kicad_sch"
+			(at 33.02 118.6946 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_demo_project"
+				(path "/8ecc33f1-8845-4b01-9d81-d131d382433a"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

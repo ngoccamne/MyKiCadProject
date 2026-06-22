@@ -7,6 +7,7 @@
 **/01_DESIGN/*.pcode
 **/01_DESIGN/*.rpts
 **/01_DESIGN/*.rpt
+**/07_REF/Lab209b3_Altium_tutorial/
 
 # --- Giữ lại các thư mục trống trên Git ---
 !**/02_Sche_PDF/.gitkeep
