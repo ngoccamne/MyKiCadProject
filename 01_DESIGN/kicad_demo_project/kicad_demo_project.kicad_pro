@@ -63,13 +63,19 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -99,7 +105,7 @@
         "isolated_copper": "warning",
         "item_on_disabled_layer": "error",
         "items_not_allowed": "error",
-        "length_out_of_range": "error",
+        "length_out_of_range": "ignore",
         "lib_footprint_issues": "warning",
         "lib_footprint_mismatch": "warning",
         "malformed_courtyard": "error",
@@ -133,16 +139,16 @@
         "track_width": "error",
         "tracks_crossing": "error",
         "tuning_profile_track_geometries": "ignore",
-        "unconnected_items": "error",
+        "unconnected_items": "ignore",
         "unresolved_variable": "error",
         "via_dangling": "warning",
         "zones_intersect": "error"
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_clearance": 0.1,
+        "min_connection": 0.2,
+        "min_copper_edge_clearance": 4.0,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -203,7 +209,10 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +239,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -240,7 +254,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "V1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -511,6 +525,15 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.15,
+        "name": "USB_90Ohm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.26,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -598,12 +621,696 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "ALTIUM_VALUE",
+          "name": "ALTIUM_VALUE",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Ambient Temperature Range High",
+          "name": "Ambient Temperature Range High",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Ambient Temperature Range Low",
+          "name": "Ambient Temperature Range Low",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Automotive",
+          "name": "Automotive",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Availability",
+          "name": "Availability",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Case Code (Imperial)",
+          "name": "Case Code (Imperial)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Case Code (Metric)",
+          "name": "Case Code (Metric)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Case/Package",
+          "name": "Case/Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Category",
+          "name": "Category",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Check_prices",
+          "name": "Check_prices",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Chung_Loai",
+          "name": "Chung_Loai",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Color",
+          "name": "Color",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ComponentLink1Description",
+          "name": "ComponentLink1Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ComponentLink1URL",
+          "name": "ComponentLink1URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ComponentLink2Description",
+          "name": "ComponentLink2Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ComponentLink2URL",
+          "name": "ComponentLink2URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ComponentLink3Description",
+          "name": "ComponentLink3Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ComponentLink3URL",
+          "name": "ComponentLink3URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Core Architecture",
+          "name": "Core Architecture",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Data Bus Width",
+          "name": "Data Bus Width",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DatasheetVersion",
+          "name": "DatasheetVersion",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Device Class L1",
+          "name": "Device Class L1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Device Class L2",
+          "name": "Device Class L2",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Device Class L3",
+          "name": "Device Class L3",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Digikey Description",
+          "name": "Digikey Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Dominant Wavelength",
+          "name": "Dominant Wavelength",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Don_Vi",
+          "name": "Don_Vi",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Eco-Plan",
+          "name": "Eco-Plan",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Fixed Output Options(V)",
+          "name": "Fixed Output Options(V)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Forward Current",
+          "name": "Forward Current",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Forward Voltage",
+          "name": "Forward Voltage",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Frequency",
+          "name": "Frequency",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Interface",
+          "name": "Interface",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Iout(Max)(A)",
+          "name": "Iout(Max)(A)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Iq(Typ)(mA)",
+          "name": "Iq(Typ)(mA)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Kieu_Chan",
+          "name": "Kieu_Chan",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LatestRevisionDate",
+          "name": "LatestRevisionDate",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LatestRevisionNote",
+          "name": "LatestRevisionNote",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Lead Free",
+          "name": "Lead Free",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Length",
+          "name": "Length",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Lens Style",
+          "name": "Lens Style",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Luminous Intensity",
+          "name": "Luminous Intensity",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Ma_Hang",
+          "name": "Ma_Hang",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer Part Number",
+          "name": "Manufacturer Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Max Junction Temp",
+          "name": "Max Junction Temp",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Max Junction Temperature (Tj)",
+          "name": "Max Junction Temperature (Tj)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Max Operating Temperature",
+          "name": "Max Operating Temperature",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Max Reverse Voltage (DC)",
+          "name": "Max Reverse Voltage (DC)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Max Supply Voltage",
+          "name": "Max Supply Voltage",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Memory Size",
+          "name": "Memory Size",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Memory Type",
+          "name": "Memory Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MF",
+          "name": "MF",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mfr_Name",
+          "name": "Mfr_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Min Operating Temperature",
+          "name": "Min Operating Temperature",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Min Supply Voltage",
+          "name": "Min Supply Voltage",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mount",
+          "name": "Mount",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mounting Technology",
+          "name": "Mounting Technology",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MP",
+          "name": "MP",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "NexarPartId",
+          "name": "NexarPartId",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of A/D Converters",
+          "name": "Number Of A/D Converters",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of Adc Channels",
+          "name": "Number Of Adc Channels",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of Cores",
+          "name": "Number Of Cores",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of Ethernet Channels",
+          "name": "Number Of Ethernet Channels",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of I/Os",
+          "name": "Number Of I/Os",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of I2C Channels",
+          "name": "Number Of I2C Channels",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of Pwm Channels",
+          "name": "Number Of Pwm Channels",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of Spi Channels",
+          "name": "Number Of Spi Channels",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of Timers/Counters",
+          "name": "Number Of Timers/Counters",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of Uart Channels",
+          "name": "Number Of Uart Channels",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Number Of Usb Channels",
+          "name": "Number Of Usb Channels",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Octopart",
+          "name": "Octopart",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PackageDescription",
+          "name": "PackageDescription",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PackageReference",
+          "name": "PackageReference",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PackageVersion",
+          "name": "PackageVersion",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Packaging",
+          "name": "Packaging",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PartNumber",
+          "name": "PartNumber",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Peak Wavelength",
+          "name": "Peak Wavelength",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Power Dissipation",
+          "name": "Power Dissipation",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Price",
+          "name": "Price",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Published",
+          "name": "Published",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Publisher",
+          "name": "Publisher",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Purchase-URL",
+          "name": "Purchase-URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Ram Size",
+          "name": "Ram Size",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "REACH SVHC",
+          "name": "REACH SVHC",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RefDes",
+          "name": "RefDes",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Reverse Voltage",
+          "name": "Reverse Voltage",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RoHS",
+          "name": "RoHS",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SnapEDA_Link",
+          "name": "SnapEDA_Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "So_Chan",
+          "name": "So_Chan",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Standoff Height",
+          "name": "Standoff Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SubFamily",
+          "name": "SubFamily",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Supplier",
+          "name": "Supplier",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Supplier Part Number",
+          "name": "Supplier Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Temperature",
+          "name": "Temperature",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Temperature Range High",
+          "name": "Temperature Range High",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Temperature Range Low",
+          "name": "Temperature Range Low",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Ten_Linh_Kien",
+          "name": "Ten_Linh_Kien",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Test Current",
+          "name": "Test Current",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Type",
+          "name": "Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Vdo(Typ)(mV)",
+          "name": "Vdo(Typ)(mV)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Viewing Angle",
+          "name": "Viewing Angle",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Vin(Max)(V)",
+          "name": "Vin(Max)(V)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Vin(Min)(V)",
+          "name": "Vin(Min)(V)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Vout Adj(Max)(V)",
+          "name": "Vout Adj(Max)(V)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Vout Adj(Min)(V)",
+          "name": "Vout Adj(Min)(V)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Wavelength",
+          "name": "Wavelength",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Width",
+          "name": "Width",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Accuracy(%)",
+          "name": "Accuracy(%)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -636,7 +1343,7 @@
     "meta": {
       "version": 1
     },
-    "page_layout_descr_file": "",
+    "page_layout_descr_file": "kicad-embed://COVER_PAGE.kicad_wks",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
@@ -689,7 +1396,10 @@
       "[8] ISO_UARTc"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "MASTER_PROJECT": "",
+    "SUB_SYSTEM": ""
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

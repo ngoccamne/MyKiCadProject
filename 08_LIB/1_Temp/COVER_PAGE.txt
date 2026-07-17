@@ -1,0 +1,2 @@
+9:57:05 PM: Failed to copy the file 'C:\Users\NGOCCA~1\AppData\Local\Temp\pleF7B2.tmp' to 'C:\Program Files\KiCad\10.0\share\kicad\template\pagelayout_default.kicad_wks' (error 5: Access is denied.)
+9:57:05 PM: File 'C:\Users\NGOCCA~1\AppData\Local\Temp\pleF7B2.tmp' couldn't be renamed 'C:\Program Files\KiCad\10.0\share\kicad\template\pagelayout_default.kicad_wks' (error 5: Access is denied.)

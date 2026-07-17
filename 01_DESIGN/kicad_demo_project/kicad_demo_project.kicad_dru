@@ -1,0 +1,27 @@
+(version 1)
+(rule "Routing diff pair 1"
+	(constraint diff_pair_uncoupled (max 12.7mm))
+)
+(rule "Minimum drill size 1"
+	(constraint hole_size (min 0.2mm))
+)
+(rule "Hole to hole distance 1"
+	(constraint hole_to_hole (min 0.12mm))
+)
+(rule "Minimum soldermask sliver 1"
+	(constraint solder_mask_sliver (min 0.12mm))
+)
+(rule "Silk to soldermask clearance 1"
+	(constraint silk_clearance (min 0.12mm))
+	(condition "L == 'F.Mask' || L == 'B.Mask'")
+)
+(rule "Silk to silk clearance 1"
+	(constraint silk_clearance (min 0.12mm))
+	(condition "L == 'F.SilkS' || L == 'B.SilkS'")
+)
+(rule Matchedlengths_USB
+	(constraint length (min 1.85mm) (opt 2mm) (max 2.15mm))
+)
+(rule Matchedlengths_EMMC
+	(constraint length (min 1.85mm) (opt 2mm) (max 2.15mm))
+)

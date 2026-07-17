@@ -4,6 +4,15 @@
 	(generator_version "10.0")
 	(uuid "a4ab73aa-a262-4ad2-b2cc-9366f3317f16")
 	(paper "A3")
+	(title_block
+		(date "2026-06-25")
+		(rev "V1")
+		(comment 2 "Ngoc Cam")
+		(comment 3 "ABC")
+		(comment 4 "ABC")
+		(comment 5 "1")
+		(comment 6 "1")
+	)
 	(lib_symbols
 		(symbol "AUSB:CMP-12105-000054-1"
 			(exclude_from_sim no)
@@ -6838,16 +6847,6 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 193.04) (xy 330.2 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d8e36a6-4817-4c05-86f9-06c51e560063")
-	)
-	(wire
-		(pts
 			(xy 77.47 49.53) (xy 77.47 54.61)
 		)
 		(stroke
@@ -6885,6 +6884,16 @@
 			(type default)
 		)
 		(uuid "40335a24-9cf6-4488-b9c4-266ec10c0487")
+	)
+	(wire
+		(pts
+			(xy 375.92 160.02) (xy 379.73 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40a3e32f-e728-4071-b738-456c9562ae24")
 	)
 	(wire
 		(pts
@@ -7088,16 +7097,6 @@
 	)
 	(wire
 		(pts
-			(xy 375.92 160.02) (xy 398.78 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "571e8734-d175-44fb-aa17-40d5dc17d46d")
-	)
-	(wire
-		(pts
 			(xy 39.37 194.31) (xy 62.23 194.31)
 		)
 		(stroke
@@ -7185,6 +7184,16 @@
 			(type default)
 		)
 		(uuid "5dcaead9-7f11-4a90-9434-b90dfc1456d8")
+	)
+	(wire
+		(pts
+			(xy 326.39 210.82) (xy 330.2 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f3cccd6-0757-4407-b8de-e3fa235d0954")
 	)
 	(wire
 		(pts
@@ -7848,16 +7857,6 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 195.58) (xy 330.2 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3e63523-cde2-4d4e-b9bd-587947c68c49")
-	)
-	(wire
-		(pts
 			(xy 161.29 191.77) (xy 161.29 196.85)
 		)
 		(stroke
@@ -7958,6 +7957,16 @@
 	)
 	(wire
 		(pts
+			(xy 326.39 208.28) (xy 330.2 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aeccb533-3833-456d-b425-4911388971f6")
+	)
+	(wire
+		(pts
 			(xy 208.28 162.56) (xy 203.2 162.56)
 		)
 		(stroke
@@ -8008,16 +8017,6 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 157.48) (xy 330.2 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2b51f75-665a-4fc1-878e-963167fccb33")
-	)
-	(wire
-		(pts
 			(xy 106.68 96.33) (xy 106.68 96.52)
 		)
 		(stroke
@@ -8055,16 +8054,6 @@
 			(type default)
 		)
 		(uuid "ba4b581d-44bf-4120-85bc-23ed27d12ce8")
-	)
-	(wire
-		(pts
-			(xy 308.61 238.76) (xy 330.2 238.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bba2c357-0a78-4dbc-9462-0645840d3543")
 	)
 	(wire
 		(pts
@@ -8125,16 +8114,6 @@
 			(type default)
 		)
 		(uuid "c2e1f163-17d2-4829-a018-daa5ee33195c")
-	)
-	(wire
-		(pts
-			(xy 306.07 190.5) (xy 330.2 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6a8d00d-7cfd-4dc9-8b28-099e7e6933f1")
 	)
 	(wire
 		(pts
@@ -8295,16 +8274,6 @@
 			(type default)
 		)
 		(uuid "d54de3cf-e156-4ae1-b3c0-99ab3a4b1a8b")
-	)
-	(wire
-		(pts
-			(xy 308.61 236.22) (xy 330.2 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6f66042-c71a-4353-ae4d-323f0d24b039")
 	)
 	(wire
 		(pts
@@ -8548,13 +8517,13 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 210.82) (xy 330.2 210.82)
+			(xy 326.39 157.48) (xy 330.2 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f674d4e6-fba5-4337-852d-8ce758c8701c")
+		(uuid "f1e7b425-bd93-4293-9ea6-18a3201a8efd")
 	)
 	(wire
 		(pts
@@ -8628,16 +8597,6 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 208.28) (xy 330.2 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe227592-2d30-4dd8-a117-f4b20da87ce6")
-	)
-	(wire
-		(pts
 			(xy 68.58 103.95) (xy 68.58 109.22)
 		)
 		(stroke
@@ -8666,16 +8625,6 @@
 		)
 		(uuid "02622517-747c-4e6d-8f9b-7b816eff67e6")
 	)
-	(label "MCU_eMMC_SDMMC2_CMD"
-		(at 304.8 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0a9e0dad-dea2-4d24-9a43-26d88eb0b0d6")
-	)
 	(label "USB_2.0_D_P"
 		(at 106.68 143.51 0)
 		(effects
@@ -8685,16 +8634,6 @@
 			(justify left bottom)
 		)
 		(uuid "0f72d63e-475e-4779-a876-80a54cafc82d")
-	)
-	(label "MCU_JTAG_TDI"
-		(at 306.07 195.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0faa6877-09ba-4cdd-aef4-94db4ee6a83d")
 	)
 	(label "MCU_VCAP1"
 		(at 40.64 38.1 0)
@@ -8726,26 +8665,6 @@
 		)
 		(uuid "26efae6d-1739-47b2-afd2-98a7f219800c")
 	)
-	(label "MCU_eMMC_SDMMC2_D1"
-		(at 308.61 238.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "318fbf6f-8b9b-434f-a0ac-1f8faaba4602")
-	)
-	(label "MCU_JTAG_TCK"
-		(at 306.07 193.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "37e0c335-7dc3-4c00-9259-c2513345856b")
-	)
 	(label "MCU_OSCIN"
 		(at 163.83 175.26 0)
 		(effects
@@ -8755,26 +8674,6 @@
 			(justify left bottom)
 		)
 		(uuid "3acf815b-3baf-430f-bb40-9b4c7545fac2")
-	)
-	(label "MCU_eMMC_SDMMC2_CK"
-		(at 377.19 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3ad0832a-a28b-44ea-bb03-36bf26ccaef0")
-	)
-	(label "MCU_eMMC_SDMMC2_D0"
-		(at 308.61 236.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "44c1206c-a314-41ee-be19-3c9eea6efb9a")
 	)
 	(label "MCU_OSCOUT"
 		(at 163.83 181.61 0)
@@ -8795,16 +8694,6 @@
 			(justify left bottom)
 		)
 		(uuid "49d5c51c-1faa-414b-89fb-c9b1bf3d40f2")
-	)
-	(label "MCU_JTAG_TDO"
-		(at 307.34 208.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "54e0469f-8850-4272-982e-528e54121f38")
 	)
 	(label "MCU_OSCIN"
 		(at 369.57 104.14 0)
@@ -8886,16 +8775,6 @@
 		)
 		(uuid "7a629ab6-14ca-4db7-a5e5-2d65fdb446c6")
 	)
-	(label "MCU_JTAG_TMS"
-		(at 306.07 190.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7ef2c2dc-da02-42c6-960a-953c3f11b334")
-	)
 	(label "MCU_PDR"
 		(at 250.19 185.42 0)
 		(effects
@@ -8956,15 +8835,29 @@
 		)
 		(uuid "e248d707-e502-4bf1-b920-a544f936558d")
 	)
-	(label "MCU_eMMC_SDMMC2_D3"
-		(at 307.34 210.82 0)
+	(global_label "MCU_JTAG_TCK"
+		(shape input)
+		(at 330.2 193.04 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
-		(uuid "f6351919-d0d2-4bb6-bb29-1a424c802904")
+		(uuid "02b29758-dc40-494e-bae3-0d851257b941")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 313.4263 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "MCU_eMMC_SDMMC2_D2"
 		(shape input)
@@ -8987,6 +8880,54 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "MCU_eMMC_SDMMC2_D3"
+		(shape input)
+		(at 326.39 210.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1df1be95-4e93-4f32-8997-1e5410cc3e1d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 300.8474 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_eMMC_SDMMC2_D1"
+		(shape input)
+		(at 330.2 238.76 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3b88db2f-e731-4ad7-b900-9e3ae4b3f30c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 304.6574 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -9014,6 +8955,30 @@
 			)
 		)
 	)
+	(global_label "MCU_eMMC_SDMMC2_CK"
+		(shape input)
+		(at 379.73 160.02 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "89b8be5b-c903-4f9c-9a87-96236d614c5b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 405.3331 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "MCU_ISO_UART2_TX"
 		(shape input)
 		(at 330.2 162.56 180)
@@ -9027,6 +8992,30 @@
 		(uuid "8a7ee79a-e65f-45b4-b887-6c45bc7ed8c4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 309.072 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_JTAG_TMS"
+		(shape input)
+		(at 330.2 190.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "94f7a87b-bf08-4a4e-8abb-d2f3dc8af284")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 313.3054 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9062,6 +9051,54 @@
 			)
 		)
 	)
+	(global_label "MCU_JTAG_TDO"
+		(shape input)
+		(at 326.39 208.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b1a1e79c-9e8c-4199-b64f-643a37588385")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 309.5558 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_eMMC_SDMMC2_CMD"
+		(shape input)
+		(at 326.39 157.48 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "be28ae6f-ed1b-4de9-a5a2-38cc47fbbf0b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 299.3355 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "MCU_ISO_UART2_RX"
 		(shape input)
 		(at 330.2 165.1 180)
@@ -9086,6 +9123,30 @@
 			)
 		)
 	)
+	(global_label "MCU_eMMC_SDMMC2_D0"
+		(shape input)
+		(at 330.2 236.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dc76d96c-b197-4696-8b22-57cf289ed149")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 304.6574 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "USB_2.0_D_N"
 		(shape input)
 		(at 330.2 185.42 180)
@@ -9099,6 +9160,30 @@
 		(uuid "e20e0a96-2b9a-4e7c-8eee-6c41ab8b0839")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 314.8777 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_JTAG_TDI"
+		(shape input)
+		(at 330.2 195.58 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ea51d59b-63d6-4c48-93e5-b19c2a6f63e2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 314.0915 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9142,7 +9227,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FP-LQFP144-1A-IPC_A"
+		(property "Footprint" "Package_QFP:LQFP-144_20x20mm_P0.5mm"
 			(at 208.28 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -10154,7 +10239,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tro smd 0603"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 265.43 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -10307,7 +10392,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 106.68 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -10458,7 +10543,7 @@
 				)
 			)
 		)
-		(property "Footprint" "tro smd 0603"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 100.076 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -10612,7 +10697,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 274.32 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10861,7 +10946,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 195.58 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -11092,7 +11177,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 132.08 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -11246,7 +11331,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 252.73 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11415,7 +11500,7 @@
 				)
 			)
 		)
-		(property "Footprint" "XTAL_ECS-250-12-33Q-JES-TR"
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm_HandSoldering"
 			(at 134.62 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -11610,7 +11695,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 144.78 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -11764,7 +11849,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 152.4 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11936,7 +12021,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tro smd 0603"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 270.51 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -12167,7 +12252,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 170.18 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -12321,7 +12406,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 195.58 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12415,7 +12500,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tro smd 0603"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 281.94 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12569,7 +12654,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 77.47 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -12818,7 +12903,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 161.29 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -13302,7 +13387,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 81.28 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13455,7 +13540,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 119.38 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13686,7 +13771,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 68.58 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13839,7 +13924,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 93.98 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -14149,7 +14234,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 173.99 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14320,7 +14405,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 157.48 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -14472,7 +14557,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FP-LQFP144-1A-IPC_A"
+		(property "Footprint" "Package_QFP:LQFP-144_20x20mm_P0.5mm"
 			(at 326.39 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15482,7 +15567,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FP-LQFP144-1A-IPC_A"
+		(property "Footprint" "Package_QFP:LQFP-144_20x20mm_P0.5mm"
 			(at 330.2 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16649,7 +16734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "47346-0001_MOL"
+		(property "Footprint" "Connector_USB:USB_Micro-B_Molex_47346-0001"
 			(at 45.72 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -17010,7 +17095,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 55.88 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -17239,7 +17324,7 @@
 				)
 			)
 		)
-		(property "Footprint" "tro smd 0603"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 100.33 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -17626,7 +17711,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "CAPC1608X90"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
 			(at 129.54 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -18014,7 +18099,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 104.14 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -18186,7 +18271,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 297.18 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -18358,7 +18443,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JP8-C1T"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
 			(at 67.31 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -18457,7 +18542,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "tu 0402"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 182.88 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -18689,7 +18774,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "CAPC2012X140N"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
 			(at 34.29 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -19166,7 +19251,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "CAPC1608X90"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
 			(at 229.87 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -19476,7 +19561,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 52.07 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -19647,7 +19732,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-2012-12_Kemet-R_HandSolder"
 			(at 113.03 189.23 0)
 			(hide yes)
 			(show_name no)

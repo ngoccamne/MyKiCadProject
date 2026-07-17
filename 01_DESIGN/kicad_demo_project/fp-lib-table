@@ -1,0 +1,9 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "1_Temp") (type "KiCad") (uri "D:/Project_LIB/KiCad/1_Temp.pretty") (options "") (descr ""))
+	(lib (name "battery") (type "KiCad") (uri "D:/0_LABLIB/0_LIB/battery.pretty") (options "") (descr ""))
+	(lib (name "battery") (type "KiCad") (uri "D:/0_LABLIB/0_LIB/battery.pretty") (options "") (descr ""))
+	(lib (name "battery") (type "KiCad") (uri "D:/0_LABLIB/0_LIB/battery.pretty") (options "") (descr ""))
+	(lib (name "My_Library") (type "KiCad") (uri "D:/0_LABLIB/0_LIB/My_Library.pretty") (options "") (descr ""))
+	(lib (name "My_Library") (type "KiCad") (uri "D:/0_LABLIB/0_LIB/My_Library.pretty") (options "") (descr ""))
+)
